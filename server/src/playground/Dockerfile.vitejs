@@ -1,0 +1,25 @@
+FROM node:18-alpine
+
+# Set working directory
+WORKDIR /app 
+
+# Copy all files to the /app directory
+COPY . .
+
+# Install dependencies for the main application
+RUN npm install 
+
+# Change working directory to /app/vite
+WORKDIR /app/vite
+
+# Install dependencies for the Vite.js app
+RUN npm install
+
+# Expose port 4000 for your server and port 5173 for Vite.js development server
+EXPOSE 4100 5173
+
+# Command to run when the container starts
+CMD ["sh", "-c", "npm run dev & cd .. && npm run dev"]
+
+
+# docker run -it -p 4100:4100 -p 5173:5173 final

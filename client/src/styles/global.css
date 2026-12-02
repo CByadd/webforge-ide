@@ -1,0 +1,170 @@
+@import url("https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Permanent+Marker&display=swap");
+@import url('https://fonts.googleapis.com/css2?family=Teko:wght@300..700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Teko:wght@300..700&family=Titillium+Web:ital,wght@0,200;0,300;0,400;0,600;0,700;0,900;1,200;1,300;1,400;1,600;1,700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Kaushan+Script&family=Teko:wght@300..700&family=Titillium+Web:ital,wght@0,200;0,300;0,400;0,600;0,700;0,900;1,200;1,300;1,400;1,600;1,700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+  -webkit-tap-highlight-color: rgba(0, 0, 0, 0);
+  font-family: "Titillium Web", sans-serif;
+}
+
+input,
+textarea,
+button,
+select,
+a {
+  -webkit-tap-highlight-color: rgba(0, 0, 0, 0);
+}
+
+a:focus,
+a:visited,
+a:active {
+  outline: none;
+}
+
+:root {
+  font-size: 21px;
+  --primary-background: #111111;
+  --secondary-background: #454545;
+  --primary-color: #f6f6f6;
+  --secondary-color: #b1b1b1;
+  /* --highlight-color: #ff2600;
+   */
+   --highlight-color: #556be6;
+  --monaco-editor-background: #111111 !important;
+}
+
+.app_container {
+  width: 100vw;
+  height: 100dvh;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+}
+
+body {
+  overflow-x: hidden;
+  height: 100%;
+  
+
+}
+
+.app {
+  width: 100%;
+  max-width: 1700px;
+  height: 100%;
+}
+
+.button {
+  appearance: none;
+  border: none;
+  outline: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+}
+
+.flex {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+
+.tabs-navbar {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  color: var(--primary-color);
+  width: 100%;
+  font-size: 0.76rem;
+  background: var(--primary-background);
+}
+
+.tabs-navbar ul {
+  list-style: none;
+  display: flex;
+  justify-content: flex-start;
+  height: 100%;
+  width: 100%;
+  overflow-x: scroll;
+}
+
+.active {
+  background: #222222;
+}
+
+.active::before {
+  content: "";
+  position: absolute;
+  top: 0%;
+  left: 0%;
+  width: 100%;
+  height: 2px;
+  background: #00c2e0;
+}
+
+.tabs-navbar ul::-webkit-scrollbar {
+  height: 4px;
+  background: var(--monaco-editor-background);
+}
+
+.tabs-navbar ul::-webkit-scrollbar-thumb {
+  background: #555555;
+}
+
+.tabs-navbar ul li {
+  font-size: 0.7rem;
+  height: 100%;
+  padding: 10px 15px;
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+  position: relative;
+  white-space: nowrap;
+}
+
+.tabs-navbar ul li svg {
+  margin-left: 10px;
+}
+
+.active {
+  background: #222222;
+}
+
+input {
+  appearance: none;
+  border: none;
+  outline: none;
+}
+
+.xterm-viewport {
+  overflow-y: scroll;
+}
+.xterm-viewport::-webkit-scrollbar {
+  width: 0px;
+}
+
+#resize-btn {
+  padding: 2px;
+  height: 100%;
+  background: #222222;
+  cursor: col-resize;
+  outline: none;
+}
+
+#resize-btn:hover {
+  background: #ac00e0;
+}
+
+.resize-active {
+  background: #ac00e0 !important;
+}
+
+

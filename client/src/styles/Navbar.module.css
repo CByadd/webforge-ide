@@ -1,0 +1,84 @@
+
+.navbar {
+    height: 4rem;
+    width: 85%;
+    margin: .8rem;
+    display: flex;
+    position: sticky;
+    top: 0;
+    justify-content: space-between;
+    align-items: center;
+    overflow: hidden;
+    z-index: 111;
+    background: rgba(0, 0, 0, 0.19);
+border-radius: 16px;
+box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+backdrop-filter: blur(10.9px);
+-webkit-backdrop-filter: blur(10.9px);
+border: 1px solid rgba(0, 0, 0, 0.3);
+/* From https://css.glass */
+background: rgba(0, 0, 0, 0.19);
+border-radius: 16px;
+box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+backdrop-filter: blur(10.9px);
+-webkit-backdrop-filter: blur(10.9px);
+border: 1px solid rgba(0, 0, 0, 0.3);
+
+  }
+  
+  .navbar img {
+    width: auto;
+    height: 3.5rem;
+  }
+  
+  .login_buttons {
+    display: flex;
+    gap: 1rem;
+    margin-right: 20px;
+  }
+  
+  .login_btn, .signup_btn {
+    background: var(--highlight-color);
+    outline: none;
+    border: none;
+    color: var(--primary-color);
+    height: 34px;
+    width: 80px;
+    border-radius: 5px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: .2s ease-in-out;
+  }
+  
+  .login_btn:hover, .signup_btn:hover {
+    scale: 1.1;
+    color: black;
+    background: var(--primary-color);
+  }
+  
+
+  .icon{
+    background: var(--highlight-color);
+    border-radius: 50px;
+    width: 40px;
+    height: 40px;
+    display: flex;
+    position: relative;
+    justify-content: center;
+    align-items: center;
+    transition:  .3s ease ;
+    margin-right: .4rem;
+   
+  }
+  
+
+  .icon img {
+    filter: invert(100%);
+    margin: 3px;
+    height: 1.5rem;
+  }
+
+  .icon:hover{
+    filter: invert(100%);
+    background: black;
+  }

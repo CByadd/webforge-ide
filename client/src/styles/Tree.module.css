@@ -1,0 +1,40 @@
+.container {
+  width: 100%;
+  color: var(--primary-color);
+  cursor: pointer;
+  padding-left: 10px;
+}
+
+.con_div {
+  padding: 7px 10px;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  position: relative;
+  font-size: 14px;
+}
+
+.con_div:hover {
+  background-color: #333333;
+}
+
+.con_div span svg {
+  position: absolute;
+  top: 50%;
+  left: 0%;
+  transform: translate(-50%, -60%);
+}
+
+.con_div p svg {
+  width: 15px;
+  height: 15px;
+  margin-right: 6px;
+}
+
+.con_div input {
+  background: none;
+  height: 100%;
+  width: 100%;
+  color: var(--primary-color);
+}
